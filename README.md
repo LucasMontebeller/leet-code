@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/LucasMontebeller/leet-code/tree/master/0263-ugly-number) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/LucasMontebeller/leet-code/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [1352-product-of-the-last-k-numbers](https://github.com/LucasMontebeller/leet-code/tree/master/1352-product-of-the-last-k-numbers) |
+| [1362-closest-divisors](https://github.com/LucasMontebeller/leet-code/tree/master/1362-closest-divisors) |
 | [2139-minimum-moves-to-reach-target-score](https://github.com/LucasMontebeller/leet-code/tree/master/2139-minimum-moves-to-reach-target-score) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/LucasMontebeller/leet-code/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/LucasMontebeller/leet-code/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prime Factorization
 |  |
 | ------- |
+| [1362-closest-divisors](https://github.com/LucasMontebeller/leet-code/tree/master/1362-closest-divisors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/LucasMontebeller/leet-code/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Euclidean Algorithm
 |  |
